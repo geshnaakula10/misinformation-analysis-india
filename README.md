@@ -1,14 +1,13 @@
 # Misinformation and public sentiment across three politically charged events in India
 
-**Essentials of Data Science: Final Project, Mahindra University**
+**Essentials of Data Science: Final Project,**
 
-Team: _Member A (name, roll no.)_ · _Member B (name, roll no.)_
-Instructor: Dr. Nidhi Goyal
+Team: Geshna Akula(SE24UCSE256),  Bujulu Sai Teja Reddy(SE24UARI194)
 
-> **Demo video:** _add link here_ ([direct link](#))
-<!-- To embed: replace the line above with
-[![Project demo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID) -->
 
+> **Research paper:** [`reports/research_paper.pdf`](reports/research_paper.pdf)
+>
+> **Demo video:**
 ---
 
 ## 1. Overview
@@ -21,7 +20,7 @@ How do fact-checked misinformation and public reaction differ across three diffe
 | Special Intensive Revision (SIR) and the "13 crore voters deleted" claim | Electoral administration | Sep – Nov 2026 |
 | Operation Sindoor | National security | May 2025 |
 
-We built a linked, event-keyed dataset from three sources (**fact-check records**, **YouTube comments** and **Wikipedia page views**), tested five pre-registered hypotheses, and compared four sentiment models against human labels.
+We built a linked, event-keyed dataset from three sources (**fact-check records**, **YouTube comments** and **Wikipedia page views**), tested five pre-registered hypotheses, and compared three sentiment models against human labels.
 
 | | Hypothesis | Result |
 |---|---|---|
@@ -76,7 +75,6 @@ Changes from the proposal: GDELT news was dropped (sparse, noisy results for the
 ```bash
 python -m venv .venv && source .venv/bin/activate     # Python 3.10+
 pip install -r requirements.txt
-pip install transformers torch                         # optional: RoBERTa model (~500 MB download)
 cp .env.example .env                                   # then add your YouTube API key
 ```
 
@@ -111,7 +109,7 @@ YouTube search costs 100 quota units per call against a 10,000-unit daily limit,
 
 - **Statistics:** permutation tests for categorical associations (small counts), repeated within publisher so differences in publishers' label vocabularies can't create an effect; Kruskal–Wallis and Mann–Whitney U with Holm correction; Wilson and cluster-bootstrap (by video) confidence intervals; effect sizes (Cramér's V, ε², rank-biserial r) reported before p-values.
 - **Claim types:** keyword rules on the URL slug and claim text, audited on 40 claims (κ = 0.96).
-- **Sentiment:** VADER, validated against hand labels; compared with a TF-IDF + Logistic Regression model (60 configurations tuned with video-grouped cross-validation) and the pretrained RoBERTa model `cardiffnlp/twitter-roberta-base-sentiment-latest`.
+- **Sentiment:** VADER, validated against hand labels; compared with a majority-class baseline and a TF-IDF + Logistic Regression model (60 configurations tuned with video-grouped cross-validation). VADER and the trained model agree on only 49% of comments (κ = 0.21) yet give the same H3 result.
 
 ## 7. Results
 
@@ -138,7 +136,6 @@ Only public data permitted by each platform's API terms were collected. Comment 
 ## 10. Key references
 
 - Hutto & Gilbert (2014), VADER, ICWSM.
-- Loureiro et al. (2022), TimeLMs (RoBERTa sentiment model), ACL Demos.
 - Akbar et al. (2020), Misinformation as a window into prejudice: COVID-19 and the information environment in India, PACM HCI (CSCW).
 - Garimella & Eckles (2020), Images and misinformation in political groups: evidence from WhatsApp in India, HKS Misinformation Review.
 - Gilardi, Alizadeh & Kubli (2023), ChatGPT outperforms crowd workers for text-annotation tasks, PNAS.
