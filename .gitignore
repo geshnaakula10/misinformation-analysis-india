@@ -23,6 +23,14 @@ data/raw/*
 data/interim/*
 data/clean/*
 data/processed/youtube/private/
+/comments.jsonl
+*.jsonl
+
+# ...but share the public, text-free datasets the analysis needs
+!data/clean/factcheck_dataset.csv
+!data/clean/factcheck_with_claim_types.csv
+!data/clean/claim_type_audit.csv
+!data/raw/wikipedia_pageviews.csv
 
 # Preserve folder structures
 !data/raw/.gitkeep
