@@ -1,0 +1,247 @@
+timestamp_utc,event_id,query,language,publisher,page,records_returned,raw_file,status
+2026-11-25T14:00:24.707345+00:00,E1_CJP,NEET NEET-UG,en,unfiltered,1,0,data/raw/factchecks/E1_CJP/en/unfiltered/20261125T140024Z/page_001.json,success
+2026-11-25T14:00:25.413801+00:00,E1_CJP,NEET NEET-UG,en,altnews,1,0,data/raw/factchecks/E1_CJP/en/altnews/20261125T140025Z/page_001.json,success
+2026-11-25T14:00:31.620930+00:00,E1_CJP,NEET NEET-UG,en,boomlive,1,0,data/raw/factchecks/E1_CJP/en/boomlive/20261125T140031Z/page_001.json,success
+2026-11-25T14:00:33.318198+00:00,E1_CJP,NEET NEET-UG,hi,unfiltered,1,2,data/raw/factchecks/E1_CJP/hi/unfiltered/20261125T140033Z/page_001.json,success
+2026-11-25T14:00:34.590598+00:00,E1_CJP,NEET NEET-UG,hi,altnews,1,2,data/raw/factchecks/E1_CJP/hi/altnews/20261125T140034Z/page_001.json,success
+2026-11-25T14:00:35.305239+00:00,E1_CJP,NEET NEET-UG,hi,boomlive,1,0,data/raw/factchecks/E1_CJP/hi/boomlive/20261125T140035Z/page_001.json,success
+2026-11-25T14:00:36.944137+00:00,E2_SIR,SIR Special Intensive Revision,en,unfiltered,1,0,data/raw/factchecks/E2_SIR/en/unfiltered/20261125T140036Z/page_001.json,success
+2026-11-25T14:00:37.557692+00:00,E2_SIR,SIR Special Intensive Revision,en,altnews,1,0,data/raw/factchecks/E2_SIR/en/altnews/20261125T140037Z/page_001.json,success
+2026-11-25T14:00:38.377834+00:00,E2_SIR,SIR Special Intensive Revision,en,boomlive,1,0,data/raw/factchecks/E2_SIR/en/boomlive/20261125T140038Z/page_001.json,success
+2026-11-25T14:00:39.606156+00:00,E2_SIR,SIR Special Intensive Revision,hi,unfiltered,1,0,data/raw/factchecks/E2_SIR/hi/unfiltered/20261125T140039Z/page_001.json,success
+2026-11-25T14:00:40.829505+00:00,E2_SIR,SIR Special Intensive Revision,hi,altnews,1,0,data/raw/factchecks/E2_SIR/hi/altnews/20261125T140040Z/page_001.json,success
+2026-11-25T14:00:42.034814+00:00,E2_SIR,SIR Special Intensive Revision,hi,boomlive,1,0,data/raw/factchecks/E2_SIR/hi/boomlive/20261125T140042Z/page_001.json,success
+2026-11-25T14:00:43.452401+00:00,E3_SINDOOR,Operation Sindoor Indian Army,en,unfiltered,1,17,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261125T140043Z/page_001.json,success
+2026-11-25T14:00:44.353866+00:00,E3_SINDOOR,Operation Sindoor Indian Army,en,altnews,1,4,data/raw/factchecks/E3_SINDOOR/en/altnews/20261125T140044Z/page_001.json,success
+2026-11-25T14:00:45.449601+00:00,E3_SINDOOR,Operation Sindoor Indian Army,en,boomlive,1,3,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261125T140045Z/page_001.json,success
+2026-11-25T14:00:47.595974+00:00,E3_SINDOOR,Operation Sindoor Indian Army,hi,unfiltered,1,19,data/raw/factchecks/E3_SINDOOR/hi/unfiltered/20261125T140047Z/page_001.json,success
+2026-11-25T14:00:48.575714+00:00,E3_SINDOOR,Operation Sindoor Indian Army,hi,altnews,1,4,data/raw/factchecks/E3_SINDOOR/hi/altnews/20261125T140048Z/page_001.json,success
+2026-11-25T14:00:50.056042+00:00,E3_SINDOOR,Operation Sindoor Indian Army,hi,boomlive,1,3,data/raw/factchecks/E3_SINDOOR/hi/boomlive/20261125T140050Z/page_001.json,success
+2026-11-25T18:53:48.092386+00:00,E1_CJP,NEET NEET-UG,en,unfiltered,1,1,data/raw/factchecks/E1_CJP/en/unfiltered/20261125T185348Z/page_001.json,success
+2026-11-25T18:53:48.533326+00:00,E1_CJP,NEET NEET-UG,en,altnews,1,0,data/raw/factchecks/E1_CJP/en/altnews/20261125T185348Z/page_001.json,success
+2026-11-25T18:53:49.154778+00:00,E1_CJP,NEET NEET-UG,en,boomlive,1,0,data/raw/factchecks/E1_CJP/en/boomlive/20261125T185349Z/page_001.json,success
+2026-11-25T18:53:49.602619+00:00,E1_CJP,NEET NEET-UG,hi,unfiltered,1,2,data/raw/factchecks/E1_CJP/hi/unfiltered/20261125T185349Z/page_001.json,success
+2026-11-25T18:53:49.907240+00:00,E1_CJP,NEET NEET-UG,hi,altnews,1,0,data/raw/factchecks/E1_CJP/hi/altnews/20261125T185349Z/page_001.json,success
+2026-11-25T18:53:50.496396+00:00,E1_CJP,NEET NEET-UG,hi,boomlive,1,0,data/raw/factchecks/E1_CJP/hi/boomlive/20261125T185350Z/page_001.json,success
+2026-11-25T18:53:51.394441+00:00,E2_SIR,SIR Special Intensive Revision,en,unfiltered,1,0,data/raw/factchecks/E2_SIR/en/unfiltered/20261125T185351Z/page_001.json,success
+2026-11-25T18:53:51.819281+00:00,E2_SIR,SIR Special Intensive Revision,en,altnews,1,0,data/raw/factchecks/E2_SIR/en/altnews/20261125T185351Z/page_001.json,success
+2026-11-25T18:53:52.191062+00:00,E2_SIR,SIR Special Intensive Revision,en,boomlive,1,0,data/raw/factchecks/E2_SIR/en/boomlive/20261125T185352Z/page_001.json,success
+2026-11-25T18:53:52.773490+00:00,E2_SIR,SIR Special Intensive Revision,hi,unfiltered,1,0,data/raw/factchecks/E2_SIR/hi/unfiltered/20261125T185352Z/page_001.json,success
+2026-11-25T18:53:53.241777+00:00,E2_SIR,SIR Special Intensive Revision,hi,altnews,1,0,data/raw/factchecks/E2_SIR/hi/altnews/20261125T185353Z/page_001.json,success
+2026-11-25T18:53:53.875603+00:00,E2_SIR,SIR Special Intensive Revision,hi,boomlive,1,0,data/raw/factchecks/E2_SIR/hi/boomlive/20261125T185353Z/page_001.json,success
+2026-11-25T18:53:54.516983+00:00,E3_SINDOOR,Operation Sindoor India Pakistan conflict,en,unfiltered,1,14,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261125T185354Z/page_001.json,success
+2026-11-25T18:53:55.081045+00:00,E3_SINDOOR,Operation Sindoor India Pakistan conflict,en,altnews,1,6,data/raw/factchecks/E3_SINDOOR/en/altnews/20261125T185355Z/page_001.json,success
+2026-11-25T18:53:55.579410+00:00,E3_SINDOOR,Operation Sindoor India Pakistan conflict,en,boomlive,1,2,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261125T185355Z/page_001.json,success
+2026-11-25T18:53:57.476257+00:00,E3_SINDOOR,Operation Sindoor India Pakistan conflict,hi,unfiltered,1,17,data/raw/factchecks/E3_SINDOOR/hi/unfiltered/20261125T185357Z/page_001.json,success
+2026-11-25T18:53:57.996268+00:00,E3_SINDOOR,Operation Sindoor India Pakistan conflict,hi,altnews,1,6,data/raw/factchecks/E3_SINDOOR/hi/altnews/20261125T185357Z/page_001.json,success
+2026-11-25T18:53:58.513064+00:00,E3_SINDOOR,Operation Sindoor India Pakistan conflict,hi,boomlive,1,1,data/raw/factchecks/E3_SINDOOR/hi/boomlive/20261125T185358Z/page_001.json,success
+2026-11-26T00:26:08.661220,E1_CJP,en,NEET UG 2026 paper leak,unfiltered,1,5,success,data/raw/factchecks/E1_CJP/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:09.561067,E1_CJP,en,NEET UG 2026 paper leak,altnews,1,0,success,data/raw/factchecks/E1_CJP/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:10.101781,E1_CJP,en,NEET UG 2026 paper leak,boomlive,1,1,success,data/raw/factchecks/E1_CJP/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:10.718737,E1_CJP,en,NEET 2026 exam paper leak,unfiltered,1,4,success,data/raw/factchecks/E1_CJP/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:11.234185,E1_CJP,en,NEET 2026 exam paper leak,altnews,1,0,success,data/raw/factchecks/E1_CJP/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:12.044629,E1_CJP,en,NEET 2026 exam paper leak,boomlive,1,0,success,data/raw/factchecks/E1_CJP/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:12.757707,E1_CJP,en,NEET UG question paper leaked,unfiltered,1,1,success,data/raw/factchecks/E1_CJP/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:13.329285,E1_CJP,en,NEET UG question paper leaked,altnews,1,0,success,data/raw/factchecks/E1_CJP/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:14.124782,E1_CJP,en,NEET UG question paper leaked,boomlive,1,0,success,data/raw/factchecks/E1_CJP/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:14.817587,E1_CJP,en,NEET paper leak fake news,unfiltered,1,1,success,data/raw/factchecks/E1_CJP/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:15.360266,E1_CJP,en,NEET paper leak fake news,altnews,1,0,success,data/raw/factchecks/E1_CJP/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:15.909512,E1_CJP,en,NEET paper leak fake news,boomlive,1,1,success,data/raw/factchecks/E1_CJP/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:16.544628,E1_CJP,en,NEET exam misinformation,unfiltered,1,0,success,data/raw/factchecks/E1_CJP/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:17.146005,E1_CJP,en,NEET exam misinformation,altnews,1,0,success,data/raw/factchecks/E1_CJP/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:17.687034,E1_CJP,en,NEET exam misinformation,boomlive,1,0,success,data/raw/factchecks/E1_CJP/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:18.492009,E1_CJP,en,NEET UG 2026 viral claims,unfiltered,1,3,success,data/raw/factchecks/E1_CJP/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:19.014052,E1_CJP,en,NEET UG 2026 viral claims,altnews,1,0,success,data/raw/factchecks/E1_CJP/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:19.561672,E1_CJP,en,NEET UG 2026 viral claims,boomlive,1,1,success,data/raw/factchecks/E1_CJP/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:20.143586,E1_CJP,en,Cockroach Janta Party NEET,unfiltered,1,1,success,data/raw/factchecks/E1_CJP/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:21.183969,E1_CJP,en,Cockroach Janta Party NEET,altnews,1,0,success,data/raw/factchecks/E1_CJP/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:21.666981,E1_CJP,en,Cockroach Janta Party NEET,boomlive,1,0,success,data/raw/factchecks/E1_CJP/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:22.294729,E1_CJP,en,CJP NEET protest,unfiltered,1,1,success,data/raw/factchecks/E1_CJP/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:22.875168,E1_CJP,en,CJP NEET protest,altnews,1,0,success,data/raw/factchecks/E1_CJP/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:23.507673,E1_CJP,en,CJP NEET protest,boomlive,1,0,success,data/raw/factchecks/E1_CJP/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:24.097193,E1_CJP,en,NEET student protests 2026,unfiltered,1,0,success,data/raw/factchecks/E1_CJP/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:24.838110,E1_CJP,en,NEET student protests 2026,altnews,1,0,success,data/raw/factchecks/E1_CJP/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:25.322744,E1_CJP,en,NEET student protests 2026,boomlive,1,0,success,data/raw/factchecks/E1_CJP/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:26.114469,E1_CJP,en,NEET protest Jantar Mantar,unfiltered,1,0,success,data/raw/factchecks/E1_CJP/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:26.594598,E1_CJP,en,NEET protest Jantar Mantar,altnews,1,0,success,data/raw/factchecks/E1_CJP/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:27.407534,E1_CJP,en,NEET protest Jantar Mantar,boomlive,1,0,success,data/raw/factchecks/E1_CJP/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:27.956680,E1_CJP,en,NEET march to Parliament,unfiltered,1,0,success,data/raw/factchecks/E1_CJP/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:28.562816,E1_CJP,en,NEET march to Parliament,altnews,1,0,success,data/raw/factchecks/E1_CJP/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:29.196664,E1_CJP,en,NEET march to Parliament,boomlive,1,0,success,data/raw/factchecks/E1_CJP/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:30.062463,E1_CJP,en,NEET paper leak fact check,unfiltered,1,8,success,data/raw/factchecks/E1_CJP/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:30.627214,E1_CJP,en,NEET paper leak fact check,altnews,1,2,success,data/raw/factchecks/E1_CJP/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:31.750087,E1_CJP,en,NEET paper leak fact check,boomlive,1,1,success,data/raw/factchecks/E1_CJP/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:32.523501,E1_CJP,en,NEET UG viral video fact check,unfiltered,1,0,success,data/raw/factchecks/E1_CJP/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:33.150506,E1_CJP,en,NEET UG viral video fact check,altnews,1,0,success,data/raw/factchecks/E1_CJP/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:33.725478,E1_CJP,en,NEET UG viral video fact check,boomlive,1,1,success,data/raw/factchecks/E1_CJP/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:34.415472,E1_CJP,hi,नीट यूजी 2026 पेपर लीक,unfiltered,1,1,success,data/raw/factchecks/E1_CJP/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:35.078906,E1_CJP,hi,नीट यूजी 2026 पेपर लीक,altnews,1,0,success,data/raw/factchecks/E1_CJP/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:35.796409,E1_CJP,hi,नीट यूजी 2026 पेपर लीक,boomlive,1,0,success,data/raw/factchecks/E1_CJP/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:36.628175,E1_CJP,hi,नीट परीक्षा पेपर लीक,unfiltered,1,3,success,data/raw/factchecks/E1_CJP/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:37.171040,E1_CJP,hi,नीट परीक्षा पेपर लीक,altnews,1,0,success,data/raw/factchecks/E1_CJP/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:37.683427,E1_CJP,hi,नीट परीक्षा पेपर लीक,boomlive,1,1,success,data/raw/factchecks/E1_CJP/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:38.459925,E1_CJP,hi,नीट पेपर लीक फर्जी खबर,unfiltered,1,0,success,data/raw/factchecks/E1_CJP/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:39.481854,E1_CJP,hi,नीट पेपर लीक फर्जी खबर,altnews,1,0,success,data/raw/factchecks/E1_CJP/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:40.067766,E1_CJP,hi,नीट पेपर लीक फर्जी खबर,boomlive,1,0,success,data/raw/factchecks/E1_CJP/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:40.714023,E1_CJP,hi,नीट परीक्षा फर्जी खबर,unfiltered,1,0,success,data/raw/factchecks/E1_CJP/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:41.377797,E1_CJP,hi,नीट परीक्षा फर्जी खबर,altnews,1,0,success,data/raw/factchecks/E1_CJP/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:42.063423,E1_CJP,hi,नीट परीक्षा फर्जी खबर,boomlive,1,0,success,data/raw/factchecks/E1_CJP/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:43.184151,E1_CJP,hi,नीट पेपर लीक वायरल दावा,unfiltered,1,2,success,data/raw/factchecks/E1_CJP/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:43.988932,E1_CJP,hi,नीट पेपर लीक वायरल दावा,altnews,1,0,success,data/raw/factchecks/E1_CJP/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:44.502955,E1_CJP,hi,नीट पेपर लीक वायरल दावा,boomlive,1,0,success,data/raw/factchecks/E1_CJP/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:45.209646,E1_CJP,hi,नीट छात्र प्रदर्शन,unfiltered,1,0,success,data/raw/factchecks/E1_CJP/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:45.765305,E1_CJP,hi,नीट छात्र प्रदर्शन,altnews,1,0,success,data/raw/factchecks/E1_CJP/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:46.274094,E1_CJP,hi,नीट छात्र प्रदर्शन,boomlive,1,0,success,data/raw/factchecks/E1_CJP/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:47.160626,E1_CJP,hi,नीट विरोध प्रदर्शन,unfiltered,1,0,success,data/raw/factchecks/E1_CJP/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:47.831266,E1_CJP,hi,नीट विरोध प्रदर्शन,altnews,1,0,success,data/raw/factchecks/E1_CJP/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:48.355820,E1_CJP,hi,नीट विरोध प्रदर्शन,boomlive,1,0,success,data/raw/factchecks/E1_CJP/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:48.961861,E1_CJP,hi,नीट प्रदर्शन जंतर मंतर,unfiltered,1,0,success,data/raw/factchecks/E1_CJP/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:49.823286,E1_CJP,hi,नीट प्रदर्शन जंतर मंतर,altnews,1,0,success,data/raw/factchecks/E1_CJP/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:50.323502,E1_CJP,hi,नीट प्रदर्शन जंतर मंतर,boomlive,1,0,success,data/raw/factchecks/E1_CJP/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:50.976743,E1_CJP,hi,नीट यूजी वायरल वीडियो,unfiltered,1,0,success,data/raw/factchecks/E1_CJP/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:52.261309,E1_CJP,hi,नीट यूजी वायरल वीडियो,altnews,1,0,success,data/raw/factchecks/E1_CJP/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:53.149745,E1_CJP,hi,नीट यूजी वायरल वीडियो,boomlive,1,0,success,data/raw/factchecks/E1_CJP/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:53.840205,E1_CJP,hi,नीट पेपर लीक फैक्ट चेक,unfiltered,1,0,success,data/raw/factchecks/E1_CJP/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:55.047665,E1_CJP,hi,नीट पेपर लीक फैक्ट चेक,altnews,1,0,success,data/raw/factchecks/E1_CJP/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:55.764319,E1_CJP,hi,नीट पेपर लीक फैक्ट चेक,boomlive,1,0,success,data/raw/factchecks/E1_CJP/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:56.307828,E2_SIR,en,13 crore voters deleted,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:56.813099,E2_SIR,en,13 crore voters deleted,altnews,1,0,success,data/raw/factchecks/E2_SIR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:57.792451,E2_SIR,en,13 crore voters deleted,boomlive,1,0,success,data/raw/factchecks/E2_SIR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:26:58.346515,E2_SIR,en,13 crore voter deletion fact check,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:26:59.153464,E2_SIR,en,13 crore voter deletion fact check,altnews,1,0,success,data/raw/factchecks/E2_SIR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:26:59.757379,E2_SIR,en,13 crore voter deletion fact check,boomlive,1,0,success,data/raw/factchecks/E2_SIR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:00.653388,E2_SIR,en,13 crore names electoral roll,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:01.480959,E2_SIR,en,13 crore names electoral roll,altnews,1,0,success,data/raw/factchecks/E2_SIR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:02.272214,E2_SIR,en,13 crore names electoral roll,boomlive,1,0,success,data/raw/factchecks/E2_SIR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:03.231654,E2_SIR,en,Special Intensive Revision fact check,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:04.122052,E2_SIR,en,Special Intensive Revision fact check,altnews,1,0,success,data/raw/factchecks/E2_SIR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:04.638240,E2_SIR,en,Special Intensive Revision fact check,boomlive,1,0,success,data/raw/factchecks/E2_SIR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:05.432816,E2_SIR,en,SIR voter list misinformation,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:06.184256,E2_SIR,en,SIR voter list misinformation,altnews,1,0,success,data/raw/factchecks/E2_SIR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:06.734951,E2_SIR,en,SIR voter list misinformation,boomlive,1,0,success,data/raw/factchecks/E2_SIR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:07.761681,E2_SIR,en,SIR electoral roll deletion claims,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:08.567264,E2_SIR,en,SIR electoral roll deletion claims,altnews,1,0,success,data/raw/factchecks/E2_SIR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:09.157278,E2_SIR,en,SIR electoral roll deletion claims,boomlive,1,0,success,data/raw/factchecks/E2_SIR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:09.724717,E2_SIR,en,Election Commission 13 crore voters,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:10.256961,E2_SIR,en,Election Commission 13 crore voters,altnews,1,0,success,data/raw/factchecks/E2_SIR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:10.753565,E2_SIR,en,Election Commission 13 crore voters,boomlive,1,0,success,data/raw/factchecks/E2_SIR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:11.430712,E2_SIR,en,ASDD absent shifted dead duplicate,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:11.953577,E2_SIR,en,ASDD absent shifted dead duplicate,altnews,1,0,success,data/raw/factchecks/E2_SIR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:12.778788,E2_SIR,en,ASDD absent shifted dead duplicate,boomlive,1,0,success,data/raw/factchecks/E2_SIR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:14.400968,E2_SIR,en,voter deletion viral claim India,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:15.377200,E2_SIR,en,voter deletion viral claim India,altnews,1,0,success,data/raw/factchecks/E2_SIR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:15.953892,E2_SIR,en,voter deletion viral claim India,boomlive,1,0,success,data/raw/factchecks/E2_SIR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:16.757669,E2_SIR,en,electoral roll revision misinformation,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:17.286929,E2_SIR,en,electoral roll revision misinformation,altnews,1,0,success,data/raw/factchecks/E2_SIR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:17.789529,E2_SIR,en,electoral roll revision misinformation,boomlive,1,0,success,data/raw/factchecks/E2_SIR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:18.366185,E2_SIR,en,SIR voter list fake news,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:18.921650,E2_SIR,en,SIR voter list fake news,altnews,1,0,success,data/raw/factchecks/E2_SIR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:19.508556,E2_SIR,en,SIR voter list fake news,boomlive,1,0,success,data/raw/factchecks/E2_SIR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:20.341015,E2_SIR,en,13 crore voters misleading claim,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:20.902861,E2_SIR,en,13 crore voters misleading claim,altnews,1,0,success,data/raw/factchecks/E2_SIR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:21.780429,E2_SIR,en,13 crore voters misleading claim,boomlive,1,0,success,data/raw/factchecks/E2_SIR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:22.314630,E2_SIR,hi,13 करोड़ मतदाता हटाए गए,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:23.161077,E2_SIR,hi,13 करोड़ मतदाता हटाए गए,altnews,1,0,success,data/raw/factchecks/E2_SIR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:23.765905,E2_SIR,hi,13 करोड़ मतदाता हटाए गए,boomlive,1,0,success,data/raw/factchecks/E2_SIR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:24.412072,E2_SIR,hi,13 करोड़ वोटर फैक्ट चेक,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:25.083729,E2_SIR,hi,13 करोड़ वोटर फैक्ट चेक,altnews,1,0,success,data/raw/factchecks/E2_SIR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:25.640151,E2_SIR,hi,13 करोड़ वोटर फैक्ट चेक,boomlive,1,0,success,data/raw/factchecks/E2_SIR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:26.340578,E2_SIR,hi,मतदाता सूची से नाम हटाए गए,unfiltered,1,1,success,data/raw/factchecks/E2_SIR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:27.034436,E2_SIR,hi,मतदाता सूची से नाम हटाए गए,altnews,1,0,success,data/raw/factchecks/E2_SIR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:27.581268,E2_SIR,hi,मतदाता सूची से नाम हटाए गए,boomlive,1,1,success,data/raw/factchecks/E2_SIR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:28.431285,E2_SIR,hi,विशेष गहन पुनरीक्षण,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:29.145004,E2_SIR,hi,विशेष गहन पुनरीक्षण,altnews,1,0,success,data/raw/factchecks/E2_SIR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:29.863748,E2_SIR,hi,विशेष गहन पुनरीक्षण,boomlive,1,0,success,data/raw/factchecks/E2_SIR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:30.513040,E2_SIR,hi,एसआईआर मतदाता सूची,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:31.394295,E2_SIR,hi,एसआईआर मतदाता सूची,altnews,1,0,success,data/raw/factchecks/E2_SIR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:32.207783,E2_SIR,hi,एसआईआर मतदाता सूची,boomlive,1,0,success,data/raw/factchecks/E2_SIR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:33.345563,E2_SIR,hi,एसआईआर फर्जी खबर,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:33.968448,E2_SIR,hi,एसआईआर फर्जी खबर,altnews,1,0,success,data/raw/factchecks/E2_SIR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:34.493431,E2_SIR,hi,एसआईआर फर्जी खबर,boomlive,1,0,success,data/raw/factchecks/E2_SIR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:35.433260,E2_SIR,hi,मतदाता सूची में गड़बड़ी दावा,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:36.096846,E2_SIR,hi,मतदाता सूची में गड़बड़ी दावा,altnews,1,0,success,data/raw/factchecks/E2_SIR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:36.652428,E2_SIR,hi,मतदाता सूची में गड़बड़ी दावा,boomlive,1,0,success,data/raw/factchecks/E2_SIR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:37.277188,E2_SIR,hi,चुनाव आयोग 13 करोड़ मतदाता,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:38.318785,E2_SIR,hi,चुनाव आयोग 13 करोड़ मतदाता,altnews,1,0,success,data/raw/factchecks/E2_SIR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:38.895153,E2_SIR,hi,चुनाव आयोग 13 करोड़ मतदाता,boomlive,1,0,success,data/raw/factchecks/E2_SIR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:39.591711,E2_SIR,hi,वोटर लिस्ट से नाम हटाने का दावा,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:40.260202,E2_SIR,hi,वोटर लिस्ट से नाम हटाने का दावा,altnews,1,0,success,data/raw/factchecks/E2_SIR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:41.059493,E2_SIR,hi,वोटर लिस्ट से नाम हटाने का दावा,boomlive,1,0,success,data/raw/factchecks/E2_SIR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:42.151287,E2_SIR,hi,अनुपस्थित स्थानांतरित मृत डुप्लीकेट मतदाता,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:43.138029,E2_SIR,hi,अनुपस्थित स्थानांतरित मृत डुप्लीकेट मतदाता,altnews,1,0,success,data/raw/factchecks/E2_SIR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:44.301317,E2_SIR,hi,अनुपस्थित स्थानांतरित मृत डुप्लीकेट मतदाता,boomlive,1,0,success,data/raw/factchecks/E2_SIR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:45.121616,E2_SIR,hi,मतदाता सूची वायरल दावा,unfiltered,1,0,success,data/raw/factchecks/E2_SIR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:45.890508,E2_SIR,hi,मतदाता सूची वायरल दावा,altnews,1,0,success,data/raw/factchecks/E2_SIR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:46.593373,E2_SIR,hi,मतदाता सूची वायरल दावा,boomlive,1,0,success,data/raw/factchecks/E2_SIR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:47.483731,E3_SINDOOR,en,Operation Sindoor fact check,unfiltered,1,17,success,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:48.872341,E3_SINDOOR,en,Operation Sindoor fact check,altnews,1,2,success,data/raw/factchecks/E3_SINDOOR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:50.223983,E3_SINDOOR,en,Operation Sindoor fact check,boomlive,1,14,success,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:51.061113,E3_SINDOOR,en,Operation Sindoor fake news,unfiltered,1,2,success,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:51.794357,E3_SINDOOR,en,Operation Sindoor fake news,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:52.407299,E3_SINDOOR,en,Operation Sindoor fake news,boomlive,1,1,success,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:53.112624,E3_SINDOOR,en,Operation Sindoor misinformation,unfiltered,1,6,success,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:53.928323,E3_SINDOOR,en,Operation Sindoor misinformation,altnews,1,2,success,data/raw/factchecks/E3_SINDOOR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:54.548373,E3_SINDOOR,en,Operation Sindoor misinformation,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:55.586519,E3_SINDOOR,en,Operation Sindoor viral video,unfiltered,1,16,success,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:56.387028,E3_SINDOOR,en,Operation Sindoor viral video,altnews,1,2,success,data/raw/factchecks/E3_SINDOOR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:27:57.615023,E3_SINDOOR,en,Operation Sindoor viral video,boomlive,1,3,success,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:27:58.640819,E3_SINDOOR,en,Operation Sindoor fake video,unfiltered,1,4,success,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:27:59.350711,E3_SINDOOR,en,Operation Sindoor fake video,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:00.804271,E3_SINDOOR,en,Operation Sindoor fake video,boomlive,1,4,success,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:01.581557,E3_SINDOOR,en,India Pakistan war fake footage,unfiltered,1,1,success,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:02.280457,E3_SINDOOR,en,India Pakistan war fake footage,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:03.041793,E3_SINDOOR,en,India Pakistan war fake footage,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:03.905299,E3_SINDOOR,en,India Pakistan conflict misleading video,unfiltered,1,19,success,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:04.616321,E3_SINDOOR,en,India Pakistan conflict misleading video,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:05.426862,E3_SINDOOR,en,India Pakistan conflict misleading video,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:06.140390,E3_SINDOOR,en,Pakistan strike viral footage fact check,unfiltered,1,0,success,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:07.037286,E3_SINDOOR,en,Pakistan strike viral footage fact check,altnews,1,6,success,data/raw/factchecks/E3_SINDOOR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:07.733150,E3_SINDOOR,en,Pakistan strike viral footage fact check,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:08.934352,E3_SINDOOR,en,Indian Army strike viral claim,unfiltered,1,1,success,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:09.697506,E3_SINDOOR,en,Indian Army strike viral claim,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:10.700652,E3_SINDOOR,en,Indian Army strike viral claim,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:11.468964,E3_SINDOOR,en,Operation Sindoor AI generated video,unfiltered,1,11,success,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:12.580089,E3_SINDOOR,en,Operation Sindoor AI generated video,altnews,1,2,success,data/raw/factchecks/E3_SINDOOR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:13.569882,E3_SINDOOR,en,Operation Sindoor AI generated video,boomlive,1,6,success,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:14.402967,E3_SINDOOR,en,Operation Sindoor old video circulated,unfiltered,1,1,success,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:15.025274,E3_SINDOOR,en,Operation Sindoor old video circulated,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:15.962278,E3_SINDOOR,en,Operation Sindoor old video circulated,boomlive,1,1,success,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:16.662398,E3_SINDOOR,en,India Pakistan ceasefire misinformation,unfiltered,1,0,success,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:17.600890,E3_SINDOOR,en,India Pakistan ceasefire misinformation,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:18.606824,E3_SINDOOR,en,India Pakistan ceasefire misinformation,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:19.322273,E3_SINDOOR,en,Operation Sindoor manipulated images,unfiltered,1,0,success,data/raw/factchecks/E3_SINDOOR/en/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:20.105235,E3_SINDOOR,en,Operation Sindoor manipulated images,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/en/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:20.674147,E3_SINDOOR,en,Operation Sindoor manipulated images,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/en/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:21.542487,E3_SINDOOR,hi,ऑपरेशन सिंदूर फैक्ट चेक,unfiltered,1,12,success,data/raw/factchecks/E3_SINDOOR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:22.794914,E3_SINDOOR,hi,ऑपरेशन सिंदूर फैक्ट चेक,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:23.525318,E3_SINDOOR,hi,ऑपरेशन सिंदूर फैक्ट चेक,boomlive,1,6,success,data/raw/factchecks/E3_SINDOOR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:24.341006,E3_SINDOOR,hi,ऑपरेशन सिंदूर फर्जी खबर,unfiltered,1,2,success,data/raw/factchecks/E3_SINDOOR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:25.059384,E3_SINDOOR,hi,ऑपरेशन सिंदूर फर्जी खबर,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:25.702271,E3_SINDOOR,hi,ऑपरेशन सिंदूर फर्जी खबर,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:26.411056,E3_SINDOOR,hi,ऑपरेशन सिंदूर वायरल वीडियो,unfiltered,1,14,success,data/raw/factchecks/E3_SINDOOR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:26.978636,E3_SINDOOR,hi,ऑपरेशन सिंदूर वायरल वीडियो,altnews,1,4,success,data/raw/factchecks/E3_SINDOOR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:27.620737,E3_SINDOOR,hi,ऑपरेशन सिंदूर वायरल वीडियो,boomlive,1,4,success,data/raw/factchecks/E3_SINDOOR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:28.333748,E3_SINDOOR,hi,ऑपरेशन सिंदूर भ्रामक जानकारी,unfiltered,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:28.926972,E3_SINDOOR,hi,ऑपरेशन सिंदूर भ्रामक जानकारी,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:29.544009,E3_SINDOOR,hi,ऑपरेशन सिंदूर भ्रामक जानकारी,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:30.591055,E3_SINDOOR,hi,भारत पाकिस्तान युद्ध फर्जी वीडियो,unfiltered,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:31.398231,E3_SINDOOR,hi,भारत पाकिस्तान युद्ध फर्जी वीडियो,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:32.738752,E3_SINDOOR,hi,भारत पाकिस्तान युद्ध फर्जी वीडियो,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:33.557915,E3_SINDOOR,hi,पाकिस्तान हमले का वायरल वीडियो,unfiltered,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:34.464826,E3_SINDOOR,hi,पाकिस्तान हमले का वायरल वीडियो,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:35.195536,E3_SINDOOR,hi,पाकिस्तान हमले का वायरल वीडियो,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:36.014861,E3_SINDOOR,hi,भारतीय सेना हमले का फर्जी वीडियो,unfiltered,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:36.730940,E3_SINDOOR,hi,भारतीय सेना हमले का फर्जी वीडियो,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:37.448725,E3_SINDOOR,hi,भारतीय सेना हमले का फर्जी वीडियो,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:38.472953,E3_SINDOOR,hi,ऑपरेशन सिंदूर पुराना वीडियो,unfiltered,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:39.394092,E3_SINDOOR,hi,ऑपरेशन सिंदूर पुराना वीडियो,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:40.110694,E3_SINDOOR,hi,ऑपरेशन सिंदूर पुराना वीडियो,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:40.929297,E3_SINDOOR,hi,ऑपरेशन सिंदूर एआई वीडियो,unfiltered,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:41.599532,E3_SINDOOR,hi,ऑपरेशन सिंदूर एआई वीडियो,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:42.651532,E3_SINDOOR,hi,ऑपरेशन सिंदूर एआई वीडियो,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:43.369860,E3_SINDOOR,hi,भारत पाकिस्तान युद्ध भ्रामक दावा,unfiltered,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:44.821840,E3_SINDOOR,hi,भारत पाकिस्तान युद्ध भ्रामक दावा,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:45.445203,E3_SINDOOR,hi,भारत पाकिस्तान युद्ध भ्रामक दावा,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/boomlive/20261126_002608_266864/page_001.json
+2026-11-26T00:28:46.136274,E3_SINDOOR,hi,सीजफायर फर्जी खबर,unfiltered,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/unfiltered/20261126_002608_266864/page_001.json
+2026-11-26T00:28:46.637147,E3_SINDOOR,hi,सीजफायर फर्जी खबर,altnews,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/altnews/20261126_002608_266864/page_001.json
+2026-11-26T00:28:47.890687,E3_SINDOOR,hi,सीजफायर फर्जी खबर,boomlive,1,0,success,data/raw/factchecks/E3_SINDOOR/hi/boomlive/20261126_002608_266864/page_001.json

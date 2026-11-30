@@ -1,0 +1,17 @@
+pandas
+numpy
+requests
+python-dotenv
+pyyaml
+google-api-python-client
+google-cloud-bigquery
+beautifulsoup4
+lxml
+pyarrow
+tqdm
+python-dateutil
+langdetect
+scikit-learn
+scipy
+statsmodels
+pytest

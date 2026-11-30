@@ -1,0 +1,246 @@
+# Revised: short broad queries (Google Fact Check API matches claim text, so long phrases return 0).
+# core_keywords: an article must match at least one to be a candidate (used by the publisher collector).
+# keywords: supporting terms, only counted in n_terms. null end_date = collection date.
+events:
+  E1_CJP:
+    event_name: CJP student protests over NEET-UG 2026 paper leak
+    event_type: Protest
+    news_query: '("Cockroach Janta Party" OR "NEET paper leak" OR "NEET-UG paper leak" OR "NEET UG 2026" OR "CJP protest" OR "Jantar Mantar Protest")'
+    start_date: '2026-05-03'
+    peak_date: null
+    end_date: null
+    search_queries:
+      en:
+      - NEET
+      - paper leak
+      - Cockroach Janta Party
+      - CJP
+      - Jantar Mantar
+      - NTA
+      - NEET result
+      - NEET re-exam
+      - student protest
+      - Parliament march
+      hi:
+      - नीट
+      - पेपर लीक
+      - कॉकरोच जनता पार्टी
+      - जंतर मंतर
+      - एनटीए
+      - नीट रिज़ल्ट
+      - छात्र प्रदर्शन
+    core_keywords:
+    - NEET
+    - NEET-UG
+    - paper leak
+    - Cockroach Janta Party
+    - CJP
+    - Jantar Mantar
+    - नीट
+    keywords:
+    - NEET
+    - NEET-UG
+    - NEET UG 2026
+    - paper leak
+    - Cockroach Janta Party
+    - CJP
+    - Jantar Mantar
+    - student protest
+    - march to Parliament
+    negative_keywords:
+    - NEET coaching advertisement
+    - NEET preparation course
+    - NEET mock test
+    - NEET counselling advertisement
+    news_negative_keywords:
+    - counselling
+    - cutoff
+    - cutoffs
+    - admission
+    - merit list
+    - round 2
+    legacy_search_queries:
+      en:
+      - NEET UG 2026 paper leak
+      - NEET 2026 exam paper leak
+      - NEET UG question paper leaked
+      - NEET paper leak fake news
+      - NEET exam misinformation
+      - NEET UG 2026 viral claims
+      - Cockroach Janta Party NEET
+      - CJP NEET protest
+      - NEET student protests 2026
+      - NEET protest Jantar Mantar
+      - NEET march to Parliament
+      - NEET paper leak fact check
+      - NEET UG viral video fact check
+      hi:
+      - नीट यूजी 2026 पेपर लीक
+      - नीट परीक्षा पेपर लीक
+      - नीट पेपर लीक फर्जी खबर
+      - नीट परीक्षा फर्जी खबर
+      - नीट पेपर लीक वायरल दावा
+      - नीट छात्र प्रदर्शन
+      - नीट विरोध प्रदर्शन
+      - नीट प्रदर्शन जंतर मंतर
+      - नीट यूजी वायरल वीडियो
+      - नीट पेपर लीक फैक्ट चेक
+    
+  E2_SIR:
+    event_name: Special Intensive Revision (SIR) of electoral rolls, incl. the "13 crore voters" claim
+    event_type: Electoral administration
+    news_query: '("Special Intensive Revision" OR "13 crore voters" OR "ASDD" OR "SIR voter list" OR "SIR electoral roll")'
+    start_date: '2025-06-24'
+    peak_date: null
+    end_date: null
+    search_queries:
+      en:
+      - SIR
+      - Special Intensive Revision
+      - voter list
+      - electoral roll
+      - Election Commission
+      - vote chori
+      - voters deleted
+      - Bihar voter
+      - West Bengal SIR
+      - Form 6
+      - BLO
+      - 13 crore
+      hi:
+      - एसआईआर
+      - विशेष गहन पुनरीक्षण
+      - मतदाता सूची
+      - वोटर लिस्ट
+      - चुनाव आयोग
+      - वोट चोरी
+      - नाम कटे
+      - बिहार मतदाता
+      - 13 करोड़
+    core_keywords:
+    - SIR
+    - Special Intensive Revision
+    - 13 crore
+    - voters deleted
+    - voter deletion
+    - electoral roll
+    - ASDD
+    - vote chori
+    - voter list
+    - एसआईआर
+    - मतदाता सूची
+    - वोटर लिस्ट
+    keywords:
+    - SIR
+    - Special Intensive Revision
+    - 13 crore
+    - 13 crore voters
+    - voters deleted
+    - voter deletion
+    - electoral roll
+    - ASDD
+    - Election Commission
+    - voter list
+    - vote chori
+    negative_keywords:
+    - SIR form download
+    - voter registration advertisement
+    - how to apply voter ID
+    legacy_search_queries:
+      en:
+      - 13 crore voters deleted
+      - 13 crore voter deletion fact check
+      - 13 crore names electoral roll
+      - Special Intensive Revision fact check
+      - SIR voter list misinformation
+      - SIR electoral roll deletion claims
+      - Election Commission 13 crore voters
+      - ASDD absent shifted dead duplicate
+      - voter deletion viral claim India
+      - electoral roll revision misinformation
+      - SIR voter list fake news
+      - 13 crore voters misleading claim
+      hi:
+      - 13 करोड़ मतदाता हटाए गए
+      - 13 करोड़ वोटर फैक्ट चेक
+      - मतदाता सूची से नाम हटाए गए
+      - विशेष गहन पुनरीक्षण
+      - एसआईआर मतदाता सूची
+      - एसआईआर फर्जी खबर
+      - मतदाता सूची में गड़बड़ी दावा
+      - चुनाव आयोग 13 करोड़ मतदाता
+      - वोटर लिस्ट से नाम हटाने का दावा
+      - अनुपस्थित स्थानांतरित मृत डुप्लीकेट मतदाता
+      - मतदाता सूची वायरल दावा
+  E3_SINDOOR:
+    event_name: Operation Sindoor
+    event_type: National security
+    news_query: '("Operation Sindoor" OR "Op Sindoor")'
+    start_date: '2025-05-01'
+    peak_date: null
+    end_date: '2025-05-31'
+    search_queries:
+      en:
+      - Operation Sindoor
+      - Sindoor
+      - India Pakistan
+      - ceasefire
+      - Indian Army
+      - Pakistan strike
+      - Pahalgam
+      hi:
+      - ऑपरेशन सिंदूर
+      - सिंदूर
+      - भारत पाकिस्तान
+      - सीजफायर
+      - भारतीय सेना
+      - पहलगाम
+    core_keywords:
+    - Operation Sindoor
+    - Sindoor
+    - India Pakistan
+    - ऑपरेशन सिंदूर
+    - सिंदूर
+    keywords:
+    - Operation Sindoor
+    - India Pakistan conflict
+    - Indian Army
+    - Pakistan
+    - ceasefire
+    - strike
+    - fake video
+    - viral video
+    - misinformation
+    - fact check
+    negative_keywords:
+    - cosmetic sindoor
+    - religious sindoor
+    - sindoor product
+    - sindoor ceremony
+    legacy_search_queries:
+      en:
+      - Operation Sindoor fact check
+      - Operation Sindoor fake news
+      - Operation Sindoor misinformation
+      - Operation Sindoor viral video
+      - Operation Sindoor fake video
+      - India Pakistan war fake footage
+      - India Pakistan conflict misleading video
+      - Pakistan strike viral footage fact check
+      - Indian Army strike viral claim
+      - Operation Sindoor AI generated video
+      - Operation Sindoor old video circulated
+      - India Pakistan ceasefire misinformation
+      - Operation Sindoor manipulated images
+      hi:
+      - ऑपरेशन सिंदूर फैक्ट चेक
+      - ऑपरेशन सिंदूर फर्जी खबर
+      - ऑपरेशन सिंदूर वायरल वीडियो
+      - ऑपरेशन सिंदूर भ्रामक जानकारी
+      - भारत पाकिस्तान युद्ध फर्जी वीडियो
+      - पाकिस्तान हमले का वायरल वीडियो
+      - भारतीय सेना हमले का फर्जी वीडियो
+      - ऑपरेशन सिंदूर पुराना वीडियो
+      - ऑपरेशन सिंदूर एआई वीडियो
+      - भारत पाकिस्तान युद्ध भ्रामक दावा
+      - सीजफायर फर्जी खबर

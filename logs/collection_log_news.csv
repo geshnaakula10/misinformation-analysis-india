@@ -1,0 +1,151 @@
+run_at,event_id,day,query,n_articles,capped,status
+2026-11-28T14:21:16,E1_CJP,2026-09-03,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"")",0,0,failed
+2026-11-28T14:22:46,E1_CJP,2026-09-04,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"")",0,0,failed
+2026-11-28T14:23:17,E1_CJP,2026-09-05,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"")",44,0,ok
+2026-11-28T14:46:44,E1_CJP,2026-09-03,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"")",0,0,failed
+2026-11-28T14:47:20,E1_CJP,2026-09-04,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"")",65,0,ok
+2026-11-28T14:47:20,E1_CJP,2026-09-05,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"")",44,0,cached
+2026-11-28T23:19:49,E1_CJP,2026-09-03,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"")",19,0,ok
+2026-11-28T23:19:49,E1_CJP,2026-09-04,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"")",65,0,cached
+2026-11-28T23:19:49,E1_CJP,2026-09-05,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"")",44,0,cached
+2026-11-28T23:21:28,E1_CJP,2026-09-03,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"")",19,0,cached
+2026-11-28T23:21:28,E1_CJP,2026-09-04,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"")",65,0,cached
+2026-11-28T23:21:28,E1_CJP,2026-09-05,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"")",44,0,cached
+2026-11-28T23:55:40,E1_CJP,2026-09-01,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",36,0,ok
+2026-11-29T00:03:00,E1_CJP,2026-09-02,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T00:03:00,E1_CJP,2026-09-03,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",19,0,cached
+2026-11-29T00:03:00,E1_CJP,2026-09-04,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",65,0,cached
+2026-11-29T00:03:00,E1_CJP,2026-09-05,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",44,0,cached
+2026-11-29T00:05:32,E1_CJP,2026-09-06,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",31,0,ok
+2026-11-29T00:06:48,E1_CJP,2026-09-07,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",22,0,ok
+2026-11-29T00:14:04,E1_CJP,2026-09-08,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T00:14:37,E1_CJP,2026-09-09,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",27,0,ok
+2026-11-29T00:21:47,E1_CJP,2026-09-10,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T00:28:59,E1_CJP,2026-09-11,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T00:34:45,E1_CJP,2026-09-12,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",18,0,ok
+2026-11-29T00:38:35,E1_CJP,2026-09-13,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",1,0,ok
+2026-11-29T00:41:02,E1_CJP,2026-09-14,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T00:41:33,E1_CJP,2026-09-15,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T00:45:22,E1_CJP,2026-09-16,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T00:46:40,E1_CJP,2026-09-17,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T00:47:57,E1_CJP,2026-09-18,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T00:49:28,E1_CJP,2026-09-19,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",1,0,ok
+2026-11-29T00:49:57,E1_CJP,2026-09-20,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",10,0,ok
+2026-11-29T00:51:18,E1_CJP,2026-09-21,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",11,0,ok
+2026-11-29T00:58:28,E1_CJP,2026-09-22,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T01:02:26,E1_CJP,2026-09-23,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",8,0,ok
+2026-11-29T01:09:41,E1_CJP,2026-09-24,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T01:10:58,E1_CJP,2026-09-25,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",20,0,ok
+2026-11-29T01:11:27,E1_CJP,2026-09-26,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T01:18:36,E1_CJP,2026-09-27,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T01:19:12,E1_CJP,2026-09-28,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",21,0,ok
+2026-11-29T01:23:04,E1_CJP,2026-09-29,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",31,0,ok
+2026-11-29T01:24:28,E1_CJP,2026-09-30,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",7,0,ok
+2026-11-29T01:26:53,E1_CJP,2026-10-01,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",26,0,ok
+2026-11-29T01:28:07,E1_CJP,2026-10-02,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",44,0,ok
+2026-11-29T01:28:34,E1_CJP,2026-10-03,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T01:35:59,E1_CJP,2026-10-04,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T01:43:17,E1_CJP,2026-10-05,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T01:50:34,E1_CJP,2026-10-06,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T01:57:48,E1_CJP,2026-10-07,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T02:05:05,E1_CJP,2026-10-08,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T02:10:44,E1_CJP,2026-10-09,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T02:11:23,E1_CJP,2026-10-10,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",24,0,ok
+2026-11-29T02:13:44,E1_CJP,2026-10-11,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T02:21:05,E1_CJP,2026-10-12,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T02:26:37,E1_CJP,2026-10-13,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T02:27:51,E1_CJP,2026-10-14,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T02:35:12,E1_CJP,2026-10-15,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T02:36:35,E1_CJP,2026-10-16,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",164,0,ok
+2026-11-29T02:37:05,E1_CJP,2026-10-17,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",100,0,ok
+2026-11-29T02:39:30,E1_CJP,2026-10-18,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",55,0,ok
+2026-11-29T02:40:50,E1_CJP,2026-10-19,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",55,0,ok
+2026-11-29T02:46:30,E1_CJP,2026-10-20,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",61,0,ok
+2026-11-29T02:50:21,E1_CJP,2026-10-21,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",70,0,ok
+2026-11-29T02:57:36,E1_CJP,2026-10-22,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T03:01:22,E1_CJP,2026-10-23,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",18,0,ok
+2026-11-29T03:09:04,E1_CJP,2026-10-24,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T03:09:32,E1_CJP,2026-10-25,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",6,0,ok
+2026-11-29T03:10:06,E1_CJP,2026-10-26,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T03:10:40,E1_CJP,2026-10-27,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T03:17:56,E1_CJP,2026-10-28,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T03:18:27,E1_CJP,2026-10-29,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T03:18:59,E1_CJP,2026-10-30,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T03:26:11,E1_CJP,2026-10-31,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T03:27:26,E1_CJP,2026-11-01,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T03:28:37,E1_CJP,2026-11-02,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T03:29:04,E1_CJP,2026-11-03,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T03:36:38,E1_CJP,2026-11-04,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T03:37:54,E1_CJP,2026-11-05,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T03:43:34,E1_CJP,2026-11-06,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",9,0,ok
+2026-11-29T03:50:54,E1_CJP,2026-11-07,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T03:51:24,E1_CJP,2026-11-08,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",1,0,ok
+2026-11-29T03:51:56,E1_CJP,2026-11-09,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",3,0,ok
+2026-11-29T03:55:44,E1_CJP,2026-11-10,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",2,0,ok
+2026-11-29T03:56:20,E1_CJP,2026-11-11,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T04:03:31,E1_CJP,2026-11-12,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T04:04:49,E1_CJP,2026-11-13,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T04:12:06,E1_CJP,2026-11-14,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T04:19:20,E1_CJP,2026-11-15,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T04:26:31,E1_CJP,2026-11-16,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T04:30:11,E1_CJP,2026-11-17,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T04:36:06,E1_CJP,2026-11-18,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T04:38:37,E1_CJP,2026-11-19,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T04:44:20,E1_CJP,2026-11-20,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",1,0,ok
+2026-11-29T04:45:43,E1_CJP,2026-11-21,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",4,0,ok
+2026-11-29T04:51:44,E1_CJP,2026-11-22,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,ok
+2026-11-29T04:58:58,E1_CJP,2026-11-23,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T05:00:11,E1_CJP,2026-11-24,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",14,0,ok
+2026-11-29T05:00:44,E1_CJP,2026-11-25,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",6,0,ok
+2026-11-29T05:08:03,E1_CJP,2026-11-26,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T05:15:13,E1_CJP,2026-11-27,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",0,0,failed
+2026-11-29T05:15:44,E1_CJP,2026-11-28,"(""Cockroach Janta Party"" OR ""NEET paper leak"" OR ""NEET-UG paper leak"" OR ""NEET UG 2026"" OR ""CJP protest"" OR ""Jantar Mantar Protest"")",13,0,ok
+2026-11-29T05:23:02,E2_SIR,2026-09-02,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T05:30:05,E2_SIR,2026-09-03,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T05:37:48,E2_SIR,2026-09-04,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T05:45:08,E2_SIR,2026-09-05,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T05:52:33,E2_SIR,2026-09-06,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T05:59:46,E2_SIR,2026-09-07,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T06:07:09,E2_SIR,2026-09-08,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T06:14:29,E2_SIR,2026-09-09,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T06:21:44,E2_SIR,2026-09-10,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T06:28:51,E2_SIR,2026-09-11,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T06:36:17,E2_SIR,2026-09-12,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T06:43:33,E2_SIR,2026-09-13,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T06:50:51,E2_SIR,2026-09-14,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T06:58:05,E2_SIR,2026-09-15,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T07:05:25,E2_SIR,2026-09-16,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T07:12:40,E2_SIR,2026-09-17,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T07:19:55,E2_SIR,2026-09-18,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T07:27:12,E2_SIR,2026-09-19,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T07:34:37,E2_SIR,2026-09-20,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T07:41:54,E2_SIR,2026-09-21,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T07:49:12,E2_SIR,2026-09-22,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T07:56:25,E2_SIR,2026-09-23,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T08:03:52,E2_SIR,2026-09-24,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T08:11:07,E2_SIR,2026-09-25,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T08:18:17,E2_SIR,2026-09-26,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T08:25:27,E2_SIR,2026-09-27,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T08:32:41,E2_SIR,2026-09-28,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T08:40:00,E2_SIR,2026-09-29,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T08:47:17,E2_SIR,2026-09-30,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T08:54:37,E2_SIR,2026-10-01,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T09:01:47,E2_SIR,2026-10-02,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T09:09:05,E2_SIR,2026-10-03,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T09:16:20,E2_SIR,2026-10-04,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T09:23:37,E2_SIR,2026-10-05,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T09:30:41,E2_SIR,2026-10-06,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T09:38:05,E2_SIR,2026-10-07,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T09:45:23,E2_SIR,2026-10-08,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T09:52:43,E2_SIR,2026-10-09,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T09:59:57,E2_SIR,2026-10-10,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T10:07:25,E2_SIR,2026-10-11,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T10:14:43,E2_SIR,2026-10-12,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T10:21:58,E2_SIR,2026-10-13,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T10:29:11,E2_SIR,2026-10-14,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T10:36:47,E2_SIR,2026-10-15,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T10:49:33,E2_SIR,2026-10-16,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T10:56:57,E2_SIR,2026-10-17,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T11:04:14,E2_SIR,2026-10-18,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T11:11:34,E2_SIR,2026-10-19,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed
+2026-11-29T11:18:42,E2_SIR,2026-10-20,"(""Special Intensive Revision"" OR ""13 crore voters"" OR ""ASDD"" OR ""SIR voter list"" OR ""SIR electoral roll"")",0,0,failed

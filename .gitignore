@@ -1,0 +1,40 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+ # Python virtual environments
+.eds/
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw and intermediate data
+data/raw/*
+data/interim/*
+data/clean/*
+data/processed/youtube/private/
+
+# Preserve folder structures
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/clean/.gitkeep
+
+# Secrets and sensitive files
+*.key
+*.pem
+*.salt
+salt.txt
+
+# Temporary files
+*.log
+.DS_Store
