@@ -1,0 +1,4 @@
+event,n_comments,n_videos,mean,median,% positive,% neutral,% negative
+neet_cjp,2000,46,0.055,0.0,42.4,20.1,37.5
+sir_13crore,2000,44,0.091,0.0,40.9,28.1,31.0
+sindoor,2000,45,0.068,0.0,45.8,15.2,39.0

@@ -15,3 +15,11 @@ scikit-learn
 scipy
 statsmodels
 pytest
+matplotlib
+seaborn
+tabulate
+vaderSentiment
+jupyter
+# optional, for the RoBERTa model:
+transformers
+torch
